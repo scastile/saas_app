@@ -171,7 +171,7 @@ GEM
     psych (5.3.1)
       date
       stringio
-    puma (6.6.1)
+    puma (7.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.6)
@@ -300,7 +300,7 @@ DEPENDENCIES
   jquery-rails (= 4.1.1)
   listen (= 3.0.5)
   pg (~> 1.5)
-  puma (~> 6.4)
+  puma (~> 7.2)
   rails (= 7.2.3.1)
   sassc-rails (~> 2.1)
   spring
